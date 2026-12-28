@@ -1,11 +1,13 @@
 
 """Multi-satellite store-and-forward (S&F) attach: SGP4 contact plans, analytic model and planners."""
+import os
 import numpy as np
 from datetime import datetime, timezone
 from sgp4.api import Satrec, WGS72, jday
 RE=6378.137
 PLANES=(1,3,5,2,4)                                  # Kineis launch groups in launch order (June 2024 to March 2025)
 def tles(path="kineis.tle"):
+    if not os.path.exists(path): raise SystemExit("kineis.tle is missing. It is not distributed with this code: see 'Orbital data' in README.md and sf_orbits.py.")
     x=[l.strip() for l in open(path) if l.strip()]; return {x[k]:(x[k+1],x[k+2]) for k in range(0,len(x),3)}
 DT=30.0; DAYS=40; MINP=2
 JD0,FR0=jday(2026,12,28,0,0,0)

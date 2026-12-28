@@ -1,7 +1,7 @@
 {
  "note": "See the 'sources' entry for what is published and what is assumed. Change values here and rerun sf_experiments.py, sf_energy.py and the other sf_*.py scripts.",
  "sources": {
-  "satellites": "kineis.tle: public elements of all 25 Kineis satellites, CelesTrak, epochs 25-27 December 2026",
+  "satellites": "kineis.tle: public elements of all 25 Kineis satellites, CelesTrak, epochs 25-27 December 2026; not distributed, see README.md",
   "ground_stations": "Sites named by the operator (kineislaunch.com timeline, 15 sites; kineis.com news September 2024, Ascension). The operator reports 20 stations; the other 4 are not listed. Coordinates of Sweden, French Guiana, Canada, South Africa, Indonesia, Chile are ASSUMED within the named country",
   "gs_elevation_mask_deg": "ASSUMED; 5 deg gives 74 station contacts per satellite and day, against 70-80 published (SpaceOps 2025, paper 277)",
   "ue_elevation_mask_deg, pass_success, feeder_success, reject_weight_h, feeder_share_for_attach, bundle_bytes": "ASSUMED",
