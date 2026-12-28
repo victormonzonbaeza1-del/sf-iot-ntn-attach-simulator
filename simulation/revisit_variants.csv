@@ -1,0 +1,17 @@
+case,criterion,copies,mean_delay_h
+K5,mean gap greedy,1,13.833
+K5,max gap greedy,1,14.686
+K5,mean gap greedy,2,7.425
+K5,max gap greedy,2,7.271
+K5,mean gap greedy,3,4.982
+K5,max gap greedy,3,4.965
+K5,mean gap exhaustive,2,6.888
+K5,max gap exhaustive,2,6.700
+K25,mean gap greedy,1,13.276
+K25,max gap greedy,1,14.833
+K25,mean gap greedy,2,7.748
+K25,max gap greedy,2,8.138
+K25,mean gap greedy,3,5.435
+K25,max gap greedy,3,6.138
+K25,mean gap exhaustive,2,7.305
+K25,max gap exhaustive,2,7.441

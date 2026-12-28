@@ -1,0 +1,11 @@
+error_km,copies,rule,mean_h,rejected,within24h_pct,ue_energy_J
+900,1,"timer, pass start needed",15.758,0.008,74.577,6.38
+900,1,"timer, pass in progress counts",12.008,0.017,82.277,6.228
+900,1,"timer 5 min early, pass start needed",11.687,0.018,82.797,6.213
+900,1,"timer 5 min early, pass in progress counts",11.687,0.018,82.797,6.213
+900,1,list only,11.577,0.023,83.087,6.22
+900,2,"timer, pass start needed",6.497,0.029,95.763,5.988
+900,2,"timer, pass in progress counts",5.11,0.051,97.013,5.981
+900,2,"timer 5 min early, pass start needed",5.008,0.053,97.073,5.978
+900,2,"timer 5 min early, pass in progress counts",5.008,0.053,97.073,5.978
+900,2,list only,4.997,0.06,97.077,5.997

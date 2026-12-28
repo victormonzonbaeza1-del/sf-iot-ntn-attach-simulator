@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "Simulator and data for authentication-vector placement in store-and-forward IoT-NTN"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/victormonzonbaeza1-del/sf-iot-ntn-attach-simulator"
+authors:
+  - family-names: "Monzon Baeza"
+    given-names: "Victor"
+    affiliation: "Universidad Internacional de La Rioja (UNIR)"
+    orcid: "https://orcid.org/0000-0002-0035-3944"
+  - family-names: "Parada"
+    given-names: "Raúl"
+    affiliation: "Centre Tecnològic de Telecomunicacions de Catalunya (CTTC)"
+    orcid: "https://orcid.org/0000-0002-1899-5881"
+keywords:
+  - non-terrestrial networks
+  - NB-IoT
+  - store and forward
+  - LEO constellations
+  - attach procedure
+abstract: "Simulator, parameters and result tables for the first attach of Internet-of-Things devices through several store-and-forward LEO satellites: contact plans from public orbits, a closed form of the attach delay, the choice of the satellites that receive the authentication vectors, and a feeder link with finite capacity."

@@ -1,0 +1,5 @@
+constellation,mean_excess_delay_pct,max_excess_delay_pct
+K5,0.49,19.58
+K10,0.97,35.55
+K25,1.577,29.83
+K25-3gs,1.335,16.34

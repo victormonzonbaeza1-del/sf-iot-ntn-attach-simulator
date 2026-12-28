@@ -1,0 +1,162 @@
+{
+ "note": "See the 'sources' entry for what is published and what is assumed. Change values here and rerun sf_experiments.py, sf_energy.py and the other sf_*.py scripts.",
+ "sources": {
+  "satellites": "kineis.tle: public elements of all 25 Kineis satellites, CelesTrak, epochs 25-27 December 2026",
+  "ground_stations": "Sites named by the operator (kineislaunch.com timeline, 15 sites; kineis.com news September 2024, Ascension). The operator reports 20 stations; the other 4 are not listed. Coordinates of Sweden, French Guiana, Canada, South Africa, Indonesia, Chile are ASSUMED within the named country",
+  "gs_elevation_mask_deg": "ASSUMED; 5 deg gives 74 station contacts per satellite and day, against 70-80 published (SpaceOps 2025, paper 277)",
+  "ue_elevation_mask_deg, pass_success, feeder_success, reject_weight_h, feeder_share_for_attach, bundle_bytes": "ASSUMED",
+  "feeder_rate_bit_s": "ASSUMED 9.6 kbit/s; the operator's FCC filing SAT-PDR-20191011-00113 gives a 30 kHz UHF telecommand uplink, Doppler included, and no rate",
+  "energy.ue_power": "Lauridsen et al., VTC Spring 2018, Table II, device A (receive, transmit at 23 dBm, PSM)",
+  "energy.sat_power": "EnduroSat UHF Transceiver II product page: 5.5 W transmitting at 33 dBm, 1.2 W idle (used for reception). The FCC filing gives 3 dBW per carrier (33 dBm) for the Kineis downlink",
+  "energy.durations": "ASSUMED",
+  "bundle_protocol": "Sizes computed from RFC 9171, 9172, 9173 and 5326. ASSUMED: 240-byte segments, 100-byte request, segment loss; timeout margin 2 s is the default suggested in RFC 5326, section 6.5",
+  "arrival_days, warmup_days, timer_guard_s, loads": "Chosen for this study: requests arrive for 7 days, those of the first 2 are simulated and not scored. A contact works with probability 0.9, so 0.9 is the largest load that can be served"
+ },
+ "ground_stations": {
+  "Toulouse": [
+   43.6,
+   1.44
+  ],
+  "Sweden": [
+   67.86,
+   20.96
+  ],
+  "French Guiana": [
+   5.17,
+   -52.69
+  ],
+  "Canada": [
+   68.32,
+   -133.55
+  ],
+  "Reunion": [
+   -20.9,
+   55.5
+  ],
+  "South Africa": [
+   -25.89,
+   27.69
+  ],
+  "Indonesia": [
+   -6.2,
+   106.8
+  ],
+  "French Polynesia": [
+   -17.55,
+   -149.6
+  ],
+  "Gabon": [
+   0.4,
+   9.45
+  ],
+  "New Caledonia": [
+   -22.27,
+   166.45
+  ],
+  "Toronto": [
+   43.7,
+   -79.4
+  ],
+  "Chile": [
+   -33.45,
+   -70.67
+  ],
+  "Alice Springs": [
+   -23.7,
+   133.88
+  ],
+  "Easter Island": [
+   -27.15,
+   -109.43
+  ],
+  "La Paz": [
+   24.14,
+   -110.31
+  ],
+  "Ascension": [
+   -7.95,
+   -14.36
+  ]
+ },
+ "few_stations": [
+  "Sweden",
+  "Canada",
+  "Chile"
+ ],
+ "ue_elevation_mask_deg": 30.0,
+ "gs_elevation_mask_deg": 5.0,
+ "ue_count": 150,
+ "scenarios": {
+  "K5": [
+   5,
+   "all"
+  ],
+  "K10": [
+   10,
+   "all"
+  ],
+  "K25": [
+   25,
+   "all"
+  ],
+  "K25-3gs": [
+   25,
+   "few"
+  ]
+ },
+ "load_scenarios": [
+  "K25",
+  "K5"
+ ],
+ "pass_success": 0.7,
+ "feeder_success": 0.9,
+ "reject_weight_h": 1.0,
+ "max_satellites": 4,
+ "min_gain_h": 0.25,
+ "bundles_per_contact_in_simulation": 2,
+ "arrival_days": 7,
+ "horizon_days": 20,
+ "planning_scenarios": 100,
+ "seeds": 3,
+ "loads": [
+  0.02,
+  0.05,
+  0.1,
+  0.2,
+  0.4,
+  0.6,
+  0.8
+ ],
+ "feeder_rate_bit_s": 9600.0,
+ "feeder_share_for_attach": 0.1,
+ "av_bytes": 72,
+ "bundle_bytes": 6600,
+ "energy": {
+  "ue_rx_w": 0.213,
+  "ue_tx_w": 0.716,
+  "ue_psm_w": 1.3e-05,
+  "sat_tx_w": 5.5,
+  "sat_rx_w": 1.2,
+  "listen_s": 5.0,
+  "try_tx_s": 1.0,
+  "try_dl_s": 0.5,
+  "attach_tx_s": 2.0,
+  "attach_dl_s": 2.0
+ },
+ "bundle_protocol": {
+  "segment_bytes": 240,
+  "timeout_margin_s": 2.0,
+  "request_bytes": 100,
+  "segment_loss": [
+   0,
+   0.001,
+   0.01,
+   0.03,
+   0.1,
+   0.2
+  ]
+ },
+ "warmup_days": 2,
+ "timer_guard_s": 300,
+ "land_ue_seed": 5
+}

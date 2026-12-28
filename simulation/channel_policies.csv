@@ -1,0 +1,61 @@
+satellites,true_channel,planned_channel,mean_pass_success,policy,satellites_given_AVs,mean_h,p95_h,rejected_attempts,unanswered_attempts,within24h_pct,device_J,satellite_J_av,satellite_J_context
+25,constant 0.7,constant 0.7,0.7,"first heard, no timer or list",1,20.137,48.667,24.0,10.689,62.087,71.229,109.217,115.745
+25,constant 0.7,constant 0.7,0.7,"planned K=1, timer and list",1,6.788,26.258,0.025,0.435,92.247,5.995,15.085,21.613
+25,constant 0.7,constant 0.7,0.7,"planned K=1, no timer or list",1,6.788,26.258,7.567,3.66,92.247,26.32,44.698,51.226
+25,constant 0.7,constant 0.7,0.7,"planned K=2, timer and list",2,2.634,12.9,0.07,0.445,98.993,5.905,15.31,28.366
+25,constant 0.7,constant 0.7,0.7,"planned K=3, timer and list",3,1.631,3.675,0.104,0.464,99.807,5.959,15.528,35.112
+25,constant 0.7,constant 0.7,0.7,"all satellites, planned timer",25,1.174,2.808,0.125,0.474,100.0,5.995,17.196,180.396
+25,rural,rural,0.945,"first heard, no timer or list",1,15.012,24.467,24.146,1.451,79.217,53.829,84.215,90.743
+25,rural,rural,0.945,"planned K=1, timer and list",1,2.413,12.417,0.033,0.058,99.567,5.094,14.07,20.598
+25,rural,rural,0.945,"planned K=1, no timer or list",1,2.413,12.417,3.42,0.254,99.567,11.858,23.926,30.454
+25,rural,rural,0.945,"planned K=2, timer and list",2,1.166,2.525,0.12,0.064,99.987,5.213,14.401,27.457
+25,rural,rural,0.945,"planned K=3, timer and list",3,0.998,2.333,0.143,0.066,100.0,5.251,14.54,34.124
+25,rural,rural,0.945,"all satellites, planned timer",25,0.97,2.325,0.151,0.067,100.0,5.267,16.149,179.349
+25,urban,urban,0.691,"first heard, no timer or list",1,19.697,47.292,23.255,10.785,61.547,69.982,107.431,113.959
+25,urban,urban,0.691,"planned K=1, timer and list",1,4.217,15.017,0.021,0.129,96.577,5.289,14.232,20.76
+25,urban,urban,0.691,"planned K=1, no timer or list",1,4.217,15.017,4.565,2.336,96.577,18.033,32.799,39.327
+25,urban,urban,0.691,"planned K=2, timer and list",2,1.855,4.542,0.087,0.256,99.57,5.544,14.837,27.893
+25,urban,urban,0.691,"planned K=3, timer and list",3,1.403,3.258,0.113,0.382,99.94,5.81,15.327,34.911
+25,urban,urban,0.691,"all satellites, planned timer",25,1.18,2.817,0.127,0.474,100.0,6.001,17.204,180.404
+25,rural,constant 0.7,0.945,"first heard, no timer or list",1,15.012,24.467,24.146,1.451,79.217,53.829,84.215,90.743
+25,rural,constant 0.7,0.945,"planned K=1, timer and list",1,2.688,12.483,0.033,0.066,99.657,5.122,14.093,20.621
+25,rural,constant 0.7,0.945,"planned K=1, no timer or list",1,2.688,12.483,3.752,0.283,99.657,12.552,24.918,31.446
+25,rural,constant 0.7,0.945,"planned K=2, timer and list",2,1.27,2.775,0.092,0.065,99.99,5.166,14.325,27.381
+25,rural,constant 0.7,0.945,"planned K=3, timer and list",3,1.015,2.342,0.136,0.065,100.0,5.238,14.519,34.103
+25,rural,constant 0.7,0.945,"all satellites, planned timer",25,0.963,2.325,0.158,0.068,100.0,5.282,16.171,179.372
+25,urban,constant 0.7,0.691,"first heard, no timer or list",1,19.697,47.292,23.255,10.785,61.547,69.982,107.431,113.959
+25,urban,constant 0.7,0.691,"planned K=1, timer and list",1,7.702,26.625,0.025,0.558,90.427,6.271,15.424,21.952
+25,urban,constant 0.7,0.691,"planned K=1, no timer or list",1,7.702,26.625,8.957,4.469,90.427,30.512,50.743,57.271
+25,urban,constant 0.7,0.691,"planned K=2, timer and list",2,2.89,13.517,0.07,0.505,98.763,6.031,15.475,28.531
+25,urban,constant 0.7,0.691,"planned K=3, timer and list",3,1.676,3.8,0.107,0.478,99.777,5.992,15.574,35.158
+25,urban,constant 0.7,0.691,"all satellites, planned timer",25,1.181,2.817,0.126,0.474,100.0,6.0,17.202,180.402
+5,constant 0.7,constant 0.7,0.7,"first heard, no timer or list",1,18.755,48.625,4.25,2.245,60.813,17.949,31.685,38.213
+5,constant 0.7,constant 0.7,0.7,"planned K=1, timer and list",1,8.805,35.85,0.055,0.454,87.847,6.182,15.22,21.748
+5,constant 0.7,constant 0.7,0.7,"planned K=1, no timer or list",1,8.805,35.85,2.397,1.455,87.847,12.493,24.415,30.943
+5,constant 0.7,constant 0.7,0.7,"planned K=2, timer and list",2,4.347,13.237,0.1,0.47,97.58,6.09,15.462,28.518
+5,constant 0.7,constant 0.7,0.7,"planned K=3, timer and list",3,3.502,12.542,0.13,0.482,99.303,6.129,15.649,35.233
+5,constant 0.7,constant 0.7,0.7,"all satellites, planned timer",5,3.321,12.4,0.138,0.483,99.84,6.138,15.818,48.458
+5,rural,rural,0.945,"first heard, no timer or list",1,13.971,24.375,4.559,0.313,77.547,14.66,27.22,33.748
+5,rural,rural,0.945,"planned K=1, timer and list",1,3.628,12.708,0.062,0.059,98.033,5.208,14.154,20.682
+5,rural,rural,0.945,"planned K=1, no timer or list",1,3.628,12.708,2.121,0.172,98.033,9.307,20.126,26.654
+5,rural,rural,0.945,"planned K=2, timer and list",2,2.424,12.083,0.149,0.062,99.85,5.321,14.473,27.529
+5,rural,rural,0.945,"planned K=3, timer and list",3,2.314,12.058,0.17,0.063,99.983,5.36,14.608,34.192
+5,rural,rural,0.945,"all satellites, planned timer",5,2.299,12.058,0.176,0.064,100.0,5.371,14.769,47.409
+5,urban,urban,0.692,"first heard, no timer or list",1,18.606,37.617,4.252,2.212,58.7,17.882,31.598,38.126
+5,urban,urban,0.692,"planned K=1, timer and list",1,7.187,24.958,0.094,0.246,91.187,5.788,14.756,21.284
+5,urban,urban,0.692,"planned K=1, no timer or list",1,7.187,24.958,1.938,1.059,91.187,10.804,22.064,28.592
+5,urban,urban,0.692,"planned K=2, timer and list",2,3.966,12.733,0.129,0.311,98.32,5.826,15.103,28.159
+5,urban,urban,0.692,"planned K=3, timer and list",3,3.414,12.525,0.145,0.378,99.597,5.958,15.405,34.989
+5,urban,urban,0.692,"all satellites, planned timer",5,3.314,12.433,0.151,0.4,99.897,6.005,15.624,48.264
+5,rural,constant 0.7,0.945,"first heard, no timer or list",1,13.971,24.375,4.559,0.313,77.547,14.66,27.22,33.748
+5,rural,constant 0.7,0.945,"planned K=1, timer and list",1,3.834,12.842,0.074,0.062,98.02,5.246,14.195,20.723
+5,rural,constant 0.7,0.945,"planned K=1, no timer or list",1,3.834,12.842,2.097,0.171,98.02,9.27,20.058,26.586
+5,rural,constant 0.7,0.945,"planned K=2, timer and list",2,2.474,12.117,0.133,0.06,99.877,5.291,14.425,27.481
+5,rural,constant 0.7,0.945,"planned K=3, timer and list",3,2.313,12.058,0.172,0.064,99.987,5.362,14.612,34.196
+5,rural,constant 0.7,0.945,"all satellites, planned timer",5,2.294,12.058,0.181,0.064,100.0,5.381,14.785,47.425
+5,urban,constant 0.7,0.692,"first heard, no timer or list",1,18.606,37.617,4.252,2.212,58.7,17.882,31.598,38.126
+5,urban,constant 0.7,0.692,"planned K=1, timer and list",1,9.401,36.567,0.059,0.503,87.117,6.312,15.369,21.897
+5,urban,constant 0.7,0.692,"planned K=1, no timer or list",1,9.401,36.567,2.565,1.424,87.117,12.779,24.79,31.318
+5,urban,constant 0.7,0.692,"planned K=2, timer and list",2,4.494,13.833,0.109,0.433,97.587,6.045,15.386,28.442
+5,urban,constant 0.7,0.692,"planned K=3, timer and list",3,3.492,12.583,0.142,0.404,99.337,6.005,15.468,35.052
+5,urban,constant 0.7,0.692,"all satellites, planned timer",5,3.313,12.433,0.152,0.4,99.897,6.006,15.626,48.266

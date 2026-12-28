@@ -1,0 +1,7 @@
+{
+ "land_points": 150,
+ "share_of_land_without_overlap": 0.2833333333333333,
+ "propagate_one_satellite_40_days_ms": 85.97237600042718,
+ "passes_one_ue_25_satellites_ms": 9.906774994306033,
+ "closed_form_greedy_K2_ms": 257.43504099955317
+}

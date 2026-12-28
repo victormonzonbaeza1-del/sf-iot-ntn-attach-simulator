@@ -1,0 +1,37 @@
+constellation,pass_success,feeder_success,policy,mean_h,median_h,p95_h,rejected_attempts,satellites_given_AVs,within24h_pct,unfinished_pct,unanswered_attempts
+K5,0.7,0.9,single satellite (first contact),19.36,13.42,48.62,4.377,1,58.1,0.0,2.304
+K5,0.7,0.9,"all satellites, no timer",3.35,0.78,12.5,0.728,5,99.9,0.0,0.749
+K5,0.7,0.9,"all satellites, fixed 2 h",12.12,12.04,13.72,0.0,5,99.3,0.0,0.431
+K5,0.7,0.9,"all satellites, fixed 6 h",12.17,12.04,13.74,0.0,5,99.3,0.0,0.431
+K5,0.7,0.9,"all satellites, planned timer",3.35,0.78,12.5,0.154,5,99.9,0.0,0.496
+K5,0.7,0.9,planned K=1 + timer + list,8.76,1.22,35.87,0.058,1,88.4,0.0,0.452
+K5,0.7,0.9,"planned K=1, no timer or list",8.76,1.22,35.87,2.411,1,88.4,0.0,1.464
+K5,0.7,0.9,planned K=2 + timer + list,4.35,0.83,13.94,0.11,2,97.6,0.0,0.475
+K5,0.7,0.9,planned K=3 + timer + list,3.52,0.78,12.65,0.141,3,99.4,0.0,0.485
+K10,0.7,0.9,single satellite (first contact),18.93,13.43,47.27,8.917,1,59.4,0.0,4.221
+K10,0.7,0.9,"all satellites, no timer",1.94,0.79,7.54,0.702,10,100.0,0.0,0.719
+K10,0.7,0.9,"all satellites, fixed 2 h",5.64,4.75,8.75,0.0,10,100.0,0.0,0.418
+K10,0.7,0.9,"all satellites, fixed 6 h",10.01,10.93,13.35,0.0,10,100.0,0.0,0.431
+K10,0.7,0.9,"all satellites, planned timer",1.94,0.79,7.54,0.149,10,100.0,0.0,0.485
+K10,0.7,0.9,planned K=1 + timer + list,7.91,3.32,28.72,0.049,1,91.1,0.0,0.448
+K10,0.7,0.9,"planned K=1, no timer or list",7.91,3.32,28.72,3.938,1,91.1,0.0,2.093
+K10,0.7,0.9,planned K=2 + timer + list,3.43,0.99,13.04,0.095,2,98.7,0.0,0.462
+K10,0.7,0.9,planned K=3 + timer + list,2.34,0.8,8.28,0.128,3,99.8,0.0,0.471
+K25,0.7,0.9,single satellite (first contact),19.93,13.42,47.33,23.649,1,60.8,0.0,10.573
+K25,0.7,0.9,"all satellites, no timer",1.11,0.81,2.68,0.609,25,100.0,0.0,0.689
+K25,0.7,0.9,"all satellites, fixed 2 h",2.63,2.35,4.16,0.0,25,100.0,0.0,0.424
+K25,0.7,0.9,"all satellites, fixed 6 h",6.81,6.62,8.22,0.0,25,100.0,0.0,0.43
+K25,0.7,0.9,"all satellites, planned timer",1.11,0.81,2.68,0.137,25,100.0,0.0,0.487
+K25,0.7,0.9,planned K=1 + timer + list,6.71,2.23,26.4,0.02,1,92.4,0.0,0.433
+K25,0.7,0.9,"planned K=1, no timer or list",6.71,2.23,26.4,7.531,1,92.4,0.0,3.652
+K25,0.7,0.9,planned K=2 + timer + list,2.66,1.19,12.98,0.074,2,99.0,0.0,0.454
+K25,0.7,0.9,planned K=3 + timer + list,1.59,0.86,3.71,0.114,3,99.8,0.0,0.473
+K25-3gs,0.7,0.9,single satellite (first contact),19.94,13.42,47.33,23.679,1,60.8,0.0,10.586
+K25-3gs,0.7,0.9,"all satellites, no timer",2.28,2.14,4.08,1.891,25,100.0,0.0,1.241
+K25-3gs,0.7,0.9,"all satellites, fixed 2 h",2.83,2.4,4.81,0.077,25,100.0,0.0,0.455
+K25-3gs,0.7,0.9,"all satellites, fixed 6 h",6.81,6.62,8.22,0.0,25,100.0,0.0,0.43
+K25-3gs,0.7,0.9,"all satellites, planned timer",2.28,2.14,4.08,0.147,25,100.0,0.0,0.488
+K25-3gs,0.7,0.9,planned K=1 + timer + list,7.89,3.34,27.03,0.036,1,91.7,0.0,0.436
+K25-3gs,0.7,0.9,"planned K=1, no timer or list",7.89,3.34,27.03,8.981,1,91.7,0.0,4.286
+K25-3gs,0.7,0.9,planned K=2 + timer + list,3.84,2.36,14.61,0.071,2,98.9,0.0,0.453
+K25-3gs,0.7,0.9,planned K=3 + timer + list,2.83,2.2,5.2,0.099,3,99.8,0.0,0.465

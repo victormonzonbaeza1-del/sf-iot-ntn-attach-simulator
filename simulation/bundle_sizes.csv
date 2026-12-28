@@ -1,0 +1,5 @@
+payload,payload_bytes,bundle_bytes,encrypted_bundle_bytes,on_link_bytes,report_bytes,segments
+request,100,157,218,240,18,1
+av,72,129,190,212,18,1
+four av,288,346,407,440,18,2
+context,6600,6658,6719,7038,18,28

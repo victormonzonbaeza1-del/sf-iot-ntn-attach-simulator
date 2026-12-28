@@ -1,0 +1,51 @@
+case,bundle_bytes,policy,device_J,satellite_J
+base,72,"all satellites, no timer",7.31,19.12
+base,72,"all satellites, planned timer",6.04,17.27
+base,72,planned K=1 + timer + list,5.98,15.07
+base,72,"planned K=1, no timer or list",26.23,44.58
+base,72,planned K=2 + timer + list,5.93,15.35
+base,6600,"all satellites, no timer",7.31,182.32
+base,6600,"all satellites, planned timer",6.04,180.47
+base,6600,planned K=1 + timer + list,5.98,21.6
+base,6600,"planned K=1, no timer or list",26.23,51.1
+base,6600,planned K=2 + timer + list,5.93,28.4
+durations halved,72,"all satellites, no timer",3.68,10.46
+durations halved,72,"all satellites, planned timer",3.05,9.53
+durations halved,72,planned K=1 + timer + list,3.15,7.57
+durations halved,72,"planned K=1, no timer or list",13.27,22.32
+durations halved,72,planned K=2 + timer + list,3.03,7.75
+durations halved,6600,"all satellites, no timer",3.68,173.66
+durations halved,6600,"all satellites, planned timer",3.05,172.73
+durations halved,6600,planned K=1 + timer + list,3.15,14.1
+durations halved,6600,"planned K=1, no timer or list",13.27,28.85
+durations halved,6600,planned K=2 + timer + list,3.03,20.8
+durations doubled,72,"all satellites, no timer",14.57,36.44
+durations doubled,72,"all satellites, planned timer",12.03,32.73
+durations doubled,72,planned K=1 + timer + list,11.65,30.06
+durations doubled,72,"planned K=1, no timer or list",52.15,89.08
+durations doubled,72,planned K=2 + timer + list,11.74,30.55
+durations doubled,6600,"all satellites, no timer",14.57,199.64
+durations doubled,6600,"all satellites, planned timer",12.03,195.93
+durations doubled,6600,planned K=1 + timer + list,11.65,36.59
+durations doubled,6600,"planned K=1, no timer or list",52.15,95.61
+durations doubled,6600,planned K=2 + timer + list,11.74,43.6
+receiver 0.48 W,72,"all satellites, no timer",7.31,18.04
+receiver 0.48 W,72,"all satellites, planned timer",6.04,16.19
+receiver 0.48 W,72,planned K=1 + timer + list,5.98,15.02
+receiver 0.48 W,72,"planned K=1, no timer or list",26.23,44.53
+receiver 0.48 W,72,planned K=2 + timer + list,5.93,15.26
+receiver 0.48 W,6600,"all satellites, no timer",7.31,83.32
+receiver 0.48 W,6600,"all satellites, planned timer",6.04,81.47
+receiver 0.48 W,6600,planned K=1 + timer + list,5.98,17.64
+receiver 0.48 W,6600,"planned K=1, no timer or list",26.23,47.14
+receiver 0.48 W,6600,planned K=2 + timer + list,5.93,20.48
+uplink 2 Mbit/s,72,"all satellites, no timer",7.31,17.33
+uplink 2 Mbit/s,72,"all satellites, planned timer",6.04,15.47
+uplink 2 Mbit/s,72,planned K=1 + timer + list,5.98,15.0
+uplink 2 Mbit/s,72,"planned K=1, no timer or list",26.23,44.5
+uplink 2 Mbit/s,72,planned K=2 + timer + list,5.93,15.2
+uplink 2 Mbit/s,6600,"all satellites, no timer",7.31,18.11
+uplink 2 Mbit/s,6600,"all satellites, planned timer",6.04,16.26
+uplink 2 Mbit/s,6600,planned K=1 + timer + list,5.98,15.03
+uplink 2 Mbit/s,6600,"planned K=1, no timer or list",26.23,44.53
+uplink 2 Mbit/s,6600,planned K=2 + timer + list,5.93,15.27

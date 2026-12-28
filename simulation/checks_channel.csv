@@ -1,0 +1,16 @@
+channel,rule,mean_h,device_J
+constant 0.7,next 1,8.616,6.269
+constant 0.7,next 2,2.955,6.056
+constant 0.7,proposed 1,6.788,5.995
+constant 0.7,proposed 2,2.634,5.905
+constant 0.7,same 1,20.137,6.565
+rural,next 1,3.395,5.321
+rural,next 2,1.387,5.285
+rural,proposed 1,2.413,5.094
+rural,proposed 2,1.166,5.213
+rural,same 1,15.012,5.623
+urban,next 1,8.335,6.234
+urban,next 2,3.063,6.077
+urban,proposed 1,4.217,5.289
+urban,proposed 2,1.855,5.544
+urban,same 1,19.697,6.507
