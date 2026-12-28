@@ -10,10 +10,6 @@ authors:
     given-names: "Victor"
     affiliation: "Universidad Internacional de La Rioja (UNIR)"
     orcid: "https://orcid.org/0000-0002-0035-3944"
-  - family-names: "Parada"
-    given-names: "Raúl"
-    affiliation: "Centre Tecnològic de Telecomunicacions de Catalunya (CTTC)"
-    orcid: "https://orcid.org/0000-0002-1899-5881"
 keywords:
   - non-terrestrial networks
   - NB-IoT
