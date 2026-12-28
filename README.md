@@ -16,6 +16,7 @@ Tested with Python 3.13.
     cd sf-iot-ntn-attach-simulator
     pip install -r requirements.txt
     cd simulation
+    python sf_orbits.py download.txt     # once, see "Orbital data" below
     python sf_experiments.py
 
 Every script is run from `simulation/`, reads `params.json` and `kineis.tle` there, and writes its CSV tables next to them, over the ones in this repository. The scripts start worker processes by forking, so they need Linux or macOS. `sf_experiments.py` comes first; the scripts below can then run in the order given.
@@ -61,6 +62,7 @@ Every script is run from `simulation/`, reads `params.json` and `kineis.tle` the
 - `sfjoint.py`: feeder capacity, timer and list together. `sfload.py`: simpler load model with one day of arrivals.
 - `sfrules.py`: choice rules adapted from related work. They are adaptations of an idea and not the published systems.
 - `sfbundle.py`: Bundle Protocol version 7 over LTP.
+- `sf_orbits.py`: writes `kineis.tle` from a downloaded file.
 - `sfsweeps.py`: jobs for the sweeps of `sf_experiments.py`.
 
 ## Reproducibility
@@ -69,7 +71,18 @@ Random seeds are fixed. Other versions of NumPy or another processor can change 
 
 ## Orbital data
 
-`simulation/kineis.tle` holds the two-line element sets of the 25 satellites, with epochs from 25 to 27 December 2026. Source: USSPACECOM, Space-Track.org, obtained through CelesTrak (https://celestrak.org) on 27 December 2026. It is not covered by the licence of this repository; the terms are in the Space-Track.org user agreement.
+The orbits are not in this repository. The code expects them in `simulation/kineis.tle`: for each of the 25 Kinéis satellites, a line with its name (`KINEIS-1A` and so on) followed by the two lines of its element set. `simulation/kineis_epochs.csv` lists the satellites, their catalogue numbers and the epochs used in the paper, from 25 to 27 December 2026. To build the file:
+
+1. Create a free account at https://www.space-track.org and sign in.
+2. Open this address in the same browser and save the answer as a text file, for example `simulation/download.txt`:
+
+       https://www.space-track.org/basicspacedata/query/class/gp_history/NORAD_CAT_ID/60079,60081,60082,60083,60084,61220,61221,61222,61223,61224,62081,62082,62083,62084,62085,62929,62930,62931,62932,62934,63300,63301,63302,63303,63304/EPOCH/2026-12-25--2026-12-29/orderby/NORAD_CAT_ID/format/tle
+
+3. In `simulation/`, run `python sf_orbits.py download.txt`. It picks the element sets of the paper by their epochs, writes `kineis.tle`, and says which ones are missing if any is not found.
+
+CelesTrak (https://celestrak.org) gives the current elements without an account, at https://celestrak.org/NORAD/elements/gp.php?NAME=KINEIS&FORMAT=TLE. With them, run `python sf_orbits.py download.txt --latest`. The simulated period still starts on 28 December 2026, so the results differ from the paper, and more so the later the elements are.
+
+Source of the element sets used in the paper: USSPACECOM, Space-Track.org, obtained through CelesTrak on 27 December 2026.
 
 ## Licence and citation
 
